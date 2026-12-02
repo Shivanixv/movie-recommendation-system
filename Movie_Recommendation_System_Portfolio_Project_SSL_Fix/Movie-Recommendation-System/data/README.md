@@ -1,0 +1,1 @@
+The MovieLens latest-small dataset is downloaded here automatically by `python -m src.download_data`. The dataset folder is excluded from Git. Dataset source: GroupLens Research.
