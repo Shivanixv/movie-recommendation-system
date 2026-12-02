@@ -36,11 +36,4 @@ python -m src.evaluate
 2. **Collaborative filtering:** creates a movie-user ratings matrix and compares movies based on user-rating patterns.
 3. **Hybrid filtering:** averages the content and collaborative similarity scores (50% each).
 
-## Limitations
-This is a learning/portfolio baseline, not a production recommendation service. It recommends similar movies based on one selected movie, rather than building a personalized user profile. Similarity scores are ranking scores, not probabilities. The hybrid weights are simple baseline weights and have not been tuned.
-
-## Resume description (use after running and understanding the project)
-**Movie Recommendation System | Python, Pandas, Scikit-learn, Streamlit**
-- Built a hybrid movie recommendation system combining genre-based content filtering and user-rating-based collaborative filtering.
-- Applied TF-IDF vectorization and cosine similarity to identify movies with similar genre profiles and rating patterns.
-- Developed an interactive Streamlit interface to explore movie recommendations.
+ 
