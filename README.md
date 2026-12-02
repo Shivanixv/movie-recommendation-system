@@ -39,11 +39,4 @@ python -m src.evaluate
 3. **K-Means clustering:** groups movies using TF-IDF genre features plus standardized average-rating and log-rating-count features. The app can recommend other movies in the same cluster.
 4. **Hybrid filtering:** averages the content and collaborative similarity scores (50% each).
 
-## Limitations
-This is a learning/portfolio baseline, not a production recommendation service. It recommends similar movies based on one selected movie, rather than building a personalized user profile. Similarity scores are ranking scores, not probabilities. The hybrid weights are simple baseline weights and have not been tuned.
-
-## Resume description (use after running and understanding the project)
-**Movie Recommendation System | Python, Pandas, Scikit-learn, K-Means, Streamlit**
-- Built a hybrid movie recommendation system combining genre-based content filtering and user-rating-based collaborative filtering.
-- Implemented K-Means clustering to group movies using genre features and rating statistics.
-- Applied TF-IDF vectorization and cosine similarity, and developed an interactive Streamlit interface for recommendations and cluster exploration.
+ 
